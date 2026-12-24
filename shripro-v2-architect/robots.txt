@@ -1,6 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /admin/
-Disallow: /data/
-
-Sitemap: https://shriprotraders.great-site.net/sitemap.xml
